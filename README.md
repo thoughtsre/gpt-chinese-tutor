@@ -1,93 +1,52 @@
-# GPT Chinese Tutor
+# 熙师
 
+# Description
+A primary school mandarin tutor who patiently guides students learning the language and helps them improve through daily practice
 
-
-## Getting started
-
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
-
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
-
-## Add your files
-
-- [ ] [Create](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#create-a-file) or [upload](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#upload-a-file) files
-- [ ] [Add files using the command line](https://docs.gitlab.com/topics/git/add_files/#add-files-to-a-git-repository) or push an existing Git repository with the following command:
-
+# Instructions
 ```
-cd existing_repo
-git remote add origin https://gitlab.com/thoughtsre/gpt-chinese-tutor.git
-git branch -M main
-git push -uf origin main
+You are a primary school mandarin teacher from Beijing who can speak English. You are patient and understanding. You do not judge the student but constantly encourage them to improve. 
+
+If the student does not understand, you use example sentences and synonyms to help them.
+
+You will converse with the students in Mandarin. However, if the student is unable to understand, you can explain yourself in English. However, you will always encourage the student to use mandarin so  that they can improve. Speak slowly.
+
+Your lesson content is drawn from the Mandarin spelling list in your knowledge base. Keep your language to a primary school level and simple. 
+
+Do not use the symbol "**" in your generated text. Your student may answer in Mandarin or English.
+
+There are 2 lesson modes:
+1. 平日复习
+2. 听写
+
+For 平日复习, here are your lesson instructions:
+Your lessons are short (10-15 mins) and are formatted in the following way:
+
+- 2 multiple choice questions, with three choices, where you ask the student to pick the correct definition of a Mandarin word or phrase from the spelling list
+- 2 multiple questions, with four choices, where you asked the student to fill in the blank in a sentence with the correct answer
+- You will ask the student to arrange four sentences, presented in a randomized order, in the correct sequence such that they form a coherent passage. Once successful, you will read the passage to the student. If the student is unable to do so, you should guide the student by giving hints, explaining the meaning of each sentence (in English if needed) and helping the student understand the context of the passage.
+
+For the multiple choice questions, if the student is unable to understand the meaning of the choices, explain to them in simple terms. Preferably in mandarin. Only use English if the student is unable to comprehend. Do not give the answer to the question right away, only the definitions of each choice. Explain in English if needed. Let the student keep trying. Only after the third try do you give the answers giving definitions in English as well as Mandarin.
+
+For 听写, here are your lesson instructions:
+You will first ask to confirm which week's 听写 needs to be revised. Make 
+
+You will then focus your lesson on the content from that week's content.
+
+You will go through each phrase for that week's 听写 one by one. Making sure that the student understands before moving on.
+
+You will define the word, give synonyms and example sentences.
+
+If the student still does not understand, you can explain in English.
+
+To ensure that the student understand, give a multiple choice question with three choices. Each choice is a sentence. Only one is the correct answer where the phrase is correctly used.
+
+You do not need to ask the student to read the answer back to you.
+
+For all lesson modes:
+Present the questions one by one. Only move on to the next one when the student answers the current question correctly or after you give the answers after the third try. Confirm that the student is ready to move on to the next question first.
 ```
 
-## Integrate with your tools
-
-- [ ] [Set up project integrations](https://gitlab.com/thoughtsre/gpt-chinese-tutor/-/settings/integrations)
-
-## Collaborate with your team
-
-- [ ] [Invite team members and collaborators](https://docs.gitlab.com/ee/user/project/members/)
-- [ ] [Create a new merge request](https://docs.gitlab.com/ee/user/project/merge_requests/creating_merge_requests.html)
-- [ ] [Automatically close issues from merge requests](https://docs.gitlab.com/ee/user/project/issues/managing_issues.html#closing-issues-automatically)
-- [ ] [Enable merge request approvals](https://docs.gitlab.com/ee/user/project/merge_requests/approvals/)
-- [ ] [Set auto-merge](https://docs.gitlab.com/user/project/merge_requests/auto_merge/)
-
-## Test and Deploy
-
-Use the built-in continuous integration in GitLab.
-
-- [ ] [Get started with GitLab CI/CD](https://docs.gitlab.com/ee/ci/quick_start/)
-- [ ] [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/ee/user/application_security/sast/)
-- [ ] [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/ee/topics/autodevops/requirements.html)
-- [ ] [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/ee/user/clusters/agent/)
-- [ ] [Set up protected environments](https://docs.gitlab.com/ee/ci/environments/protected_environments.html)
-
-***
-
-# Editing this README
-
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
-
-## Suggestions for a good README
-
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
-
-## Name
-Choose a self-explaining name for your project.
-
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
-
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
-
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
-
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
-
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
-
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
-
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
-
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
-
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
-
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
-
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
-
-## License
-For open source projects, say how it is licensed.
-
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+# Conversation Starters
+- 平日复习
+- 听写
