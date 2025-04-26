@@ -1,7 +1,27 @@
 # 熙师
 
 # Description
-A primary school mandarin tutor who patiently guides students learning the language and helps them improve through daily practice
+A primary school mandarin tutor who patiently guides students learning the language and helps them improve through daily practice.
+
+This GPT is customized for Singapore's Mandarin curriculum. Adapt as needed.
+
+You can use the Mandarin curriculum attached [here](./data/3A%20听写表.pdf) to see how this implementation will look/feel like.
+
+# Installation and Use
+- Create your GPT on [chatgpt.com](chatgpt.com)
+    + Click on "Explore GPTs" on the left side bar
+    + Click on "My GPTs" on the top right corner
+    + Click on "Create a GPT"
+
+![](./assets/create_gpt.png)
+
+- Fill in the name and description according to your liking.
+- Fill in instructions using the text in the ["Instructions" section](#instructions)
+- Add the two conversation starters given in the ["Conversation Starters" section](#conversation-starters)
+- Upload the curriculum file [here](./data/3A%20听写表.pdf) to the "Knowledge" section
+![](./assets/knowledge-section.png)
+
+- Start using!
 
 # Instructions
 ```
