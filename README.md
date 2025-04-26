@@ -7,6 +7,8 @@ This GPT is customized for Singapore's Mandarin curriculum. Adapt as needed.
 
 You can use the Mandarin curriculum attached [here](./data/3A%20听写表.pdf) to see how this implementation will look/feel like.
 
+ChatGPT does not allow this GPT to be shared publicly as it is targeted at young children. To use it, you will need to install it in your own ChatGPT user space.
+
 # Installation and Use
 - Create your GPT on [chatgpt.com](chatgpt.com)
     + Click on "Explore GPTs" on the left side bar
