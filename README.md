@@ -1,3 +1,5 @@
+> **This repo has been migrated to [GitHub](https://github.com/thoughtsre/gpt-chinese-tutor).**
+
 # 熙师
 
 # Description
